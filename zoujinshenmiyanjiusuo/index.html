@@ -1,0 +1,954 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>神秘研究所秘密通道_密室探索路线_实验区隐藏入口</title>
+<meta name="description" content="神秘研究所秘密通道主题站，介绍实验区隐藏入口、地下回廊与通风竖井的空间结构，提供路线图解、探索须知与参观预约信息。">
+<meta name="keywords" content="神秘研究所,秘密通道,隐藏入口,地下回廊,实验室探索">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="神秘研究所秘密通道_密室探索路线_实验区隐藏入口">
+<meta property="og:description" content="探索神秘研究所秘密通道的真正入口、回廊走向与安全须知，附路线图解与参观预约入口。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --bg:#0b1220;
+  --bg-soft:#111a2e;
+  --panel:#16213a;
+  --panel-2:#1c2844;
+  --line:#2a3a5c;
+  --brand:#37c8a8;
+  --brand-2:#5aa9ff;
+  --accent:#ffd166;
+  --text:#e8eef8;
+  --muted:#9aa9c2;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(55,200,168,.14), transparent 60%),
+    radial-gradient(900px 500px at 100% 0%, rgba(90,169,255,.14), transparent 60%),
+    var(--bg);
+  color:var(--text);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:#7ff2d8}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:rgba(55,200,168,.35);color:#fff}
+.wrap{width:min(100% - 2.2rem, var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:blur(12px);
+  background:rgba(11,18,32,.82);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;letter-spacing:.5px;font-size:1.15rem;color:#fff;
+  white-space:nowrap;
+}
+.logo .dot{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#04121a;font-size:.95rem;font-weight:900;
+  box-shadow:0 0 0 1px rgba(255,255,255,.12) inset;
+}
+.logo span.brand-text{color:#fff}
+.nav{margin-left:auto}
+.nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;color:var(--muted);
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--panel);color:#fff}
+.nav a.active{color:#04121a;background:linear-gradient(135deg,var(--brand),var(--brand-2));font-weight:700}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--panel);color:var(--text);
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1rem;
+  cursor:pointer;
+}
+.nav-toggle:hover{background:var(--panel-2)}
+
+/* hero */
+.hero{padding:clamp(2rem,6vw,4.5rem) 0 clamp(1.6rem,4vw,3rem);position:relative;overflow:hidden}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 -1px 0;height:1px;
+  background:linear-gradient(90deg,transparent,var(--line),transparent);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand);background:rgba(55,200,168,.1);
+  border:1px solid rgba(55,200,168,.35);padding:.3rem .75rem;border-radius:999px;
+}
+h1{font-size:clamp(1.75rem,4.6vw,2.9rem);line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:.5px}
+h1 em{font-style:normal;color:var(--brand);}
+.lead{color:var(--muted);font-size:clamp(1rem,1.2vw,1.1rem);max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;border:none;
+  padding:.72rem 1.25rem;border-radius:11px;font-size:.98rem;font-weight:700;
+  transition:transform .18s, box-shadow .18s, background .18s;
+  text-align:center;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#04121a}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(55,200,168,.32);color:#04121a}
+.btn-ghost{background:var(--panel);color:var(--text);border:1px solid var(--line)}
+.btn-ghost:hover{transform:translateY(-2px);background:var(--panel-2);color:#fff}
+.btn-sm{padding:.45rem .8rem;font-size:.86rem;border-radius:9px}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow)}
+.hero-figure figcaption{
+  margin-top:.55rem;font-size:.8rem;color:var(--muted);text-align:right;
+}
+.stat-row{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.8rem;
+}
+.stat{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;text-align:center;
+}
+.stat b{display:block;font-size:1.35rem;color:var(--brand)}
+.stat span{font-size:.8rem;color:var(--muted)}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.section-head{max-width:72ch;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.2rem 0 .5rem}
+.section-head p{color:var(--muted);margin:0}
+.tagline{font-size:.8rem;letter-spacing:.18em;color:var(--brand-2);text-transform:uppercase}
+
+/* cards */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:linear-gradient(180deg,var(--panel),var(--bg-soft));
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  transition:transform .22s, border-color .22s, box-shadow .22s;
+}
+.card:hover{transform:translateY(-5px);border-color:rgba(55,200,168,.55);box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem}
+.card p{color:var(--muted);margin:0;font-size:.94rem}
+.card .badge{
+  display:inline-block;font-size:.72rem;letter-spacing:.1em;padding:.2rem .6rem;border-radius:999px;
+  background:rgba(90,169,255,.14);color:var(--brand-2);border:1px solid rgba(90,169,255,.35);
+  margin-bottom:.6rem;
+}
+.card-media{border-radius:10px;overflow:hidden;margin-bottom:.9rem;border:1px solid var(--line)}
+.card-media img{transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.05)}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.chip{
+  background:var(--panel);border:1px solid var(--line);color:var(--muted);
+  padding:.4rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{color:#fff;border-color:rgba(55,200,168,.6)}
+.chip[aria-pressed="true"]{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#04121a;font-weight:700;border-color:transparent}
+.search-box{margin-left:auto;display:flex;gap:.5rem}
+.search-box input{
+  background:var(--panel);border:1px solid var(--line);color:var(--text);
+  border-radius:10px;padding:.45rem .8rem;font-size:.9rem;min-width:170px;
+}
+.search-box input::placeholder{color:#6f7f9b}
+.result-note{font-size:.84rem;color:var(--muted);margin:0 0 1rem}
+
+/* route timeline */
+.route{display:grid;gap:1rem}
+.route-item{
+  display:grid;grid-template-columns:76px 1fr;gap:1rem;align-items:start;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;
+  transition:border-color .2s,background .2s;
+}
+.route-item:hover{border-color:rgba(55,200,168,.5);background:var(--panel-2)}
+.route-num{
+  width:56px;height:56px;border-radius:14px;display:grid;place-items:center;
+  font-weight:800;font-size:1.05rem;color:#04121a;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+}
+.route-item h3{margin:.1rem 0 .35rem;font-size:1.05rem}
+.route-item p{margin:0;color:var(--muted);font-size:.94rem}
+.route-meta{font-size:.8rem;color:var(--brand-2);margin-top:.5rem;display:flex;flex-wrap:wrap;gap:.7rem}
+
+/* faq */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:none}
+.faq summary{
+  cursor:pointer;list-style:none;padding:1rem 1.1rem;font-weight:700;font-size:1rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;transition:background .2s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{background:var(--panel-2)}
+.faq summary::after{
+  content:"+";font-size:1.2rem;color:var(--brand);transition:transform .25s;flex:0 0 auto;
+}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .faq-body{padding:0 1.1rem 1.1rem;color:var(--muted);font-size:.94rem}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem}
+.gallery figure{margin:0;border-radius:12px;overflow:hidden;border:1px solid var(--line);position:relative;background:var(--panel)}
+.gallery img{aspect-ratio:4/3;object-fit:cover;transition:transform .5s, filter .5s;filter:saturate(.9)}
+.gallery figure:hover img{transform:scale(1.08);filter:saturate(1.15)}
+.gallery figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.6rem .7rem;font-size:.78rem;
+  background:linear-gradient(180deg,transparent,rgba(4,10,20,.9));color:#dbe6f6;
+}
+
+/* info strip */
+.strip{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;
+  background:linear-gradient(135deg,rgba(55,200,168,.1),rgba(90,169,255,.1));
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+}
+.strip h3{margin:.1rem 0 .4rem}
+.strip p{margin:0;color:var(--muted);font-size:.94rem}
+
+/* interactions */
+.action-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.toggle-btn{
+  background:var(--panel);border:1px solid var(--line);color:var(--muted);
+  border-radius:10px;padding:.5rem .9rem;cursor:pointer;font-size:.88rem;
+  display:inline-flex;align-items:center;gap:.45rem;transition:.2s;
+}
+.toggle-btn:hover{color:#fff;border-color:rgba(55,200,168,.55)}
+.toggle-btn.liked{color:#04121a;background:linear-gradient(135deg,var(--accent),#ffb703);border-color:transparent;font-weight:700}
+.toggle-btn.faved{color:#04121a;background:linear-gradient(135deg,var(--brand),var(--brand-2));border-color:transparent;font-weight:700}
+
+/* modal + toast */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(4,9,18,.72);backdrop-filter:blur(4px);
+  display:none;place-items:center;padding:1.2rem;z-index:100;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:var(--panel);border:1px solid var(--line);border-radius:16px;
+  max-width:520px;width:100%;padding:1.4rem;box-shadow:var(--shadow);
+}
+.modal h3{margin:.1rem 0 .7rem}
+.modal p{color:var(--muted);font-size:.94rem}
+.modal-close{
+  display:block;margin-left:auto;background:none;border:1px solid var(--line);color:var(--muted);
+  border-radius:8px;padding:.25rem .7rem;cursor:pointer;
+}
+.modal-close:hover{color:#fff}
+.modal input{width:100%;background:var(--bg);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:.6rem .8rem;font-size:.92rem;margin:.5rem 0 1rem}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#04121a;
+  padding:.6rem 1.1rem;border-radius:999px;font-weight:700;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.back-top{
+  position:fixed;right:18px;bottom:18px;z-index:90;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--panel);color:var(--text);cursor:pointer;
+  display:grid;place-items:center;font-size:1.05rem;opacity:0;pointer-events:none;transition:.25s;
+  box-shadow:var(--shadow);
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--panel-2);color:var(--brand)}
+
+/* comments */
+.comment-list{display:grid;gap:.8rem;margin-top:1rem}
+.comment{
+  background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;font-size:.92rem;
+}
+.comment strong{color:#fff}
+.comment time{color:#6f7f9b;font-size:.78rem;margin-left:.5rem}
+.comment p{margin:.35rem 0 0;color:var(--muted)}
+.comment-more{margin-top:.8rem}
+
+/* footer */
+.site-footer{
+  margin-top:2rem;border-top:1px solid var(--line);background:rgba(8,14,26,.85);
+  padding:2.4rem 0 1.4rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.footer-grid h4{margin:.1rem 0 .7rem;font-size:.95rem;color:#fff}
+.footer-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.footer-grid a,.footer-grid li{color:var(--muted);font-size:.88rem}
+.footer-grid a:hover{color:var(--brand)}
+.footer-bottom{
+  margin-top:1.8rem;border-top:1px solid var(--line);padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#6f7f9b;font-size:.82rem;
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap}
+  .nav-toggle{display:block}
+  .nav{
+    margin-left:0;width:100%;max-height:0;overflow:hidden;
+    transition:max-height .3s ease;
+  }
+  .nav.open{max-height:420px}
+  .nav ul{flex-direction:column;padding:.4rem 0 .6rem}
+  .nav a{padding:.65rem .9rem}
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .stat-row{grid-template-columns:1fr 1fr}
+  .strip{grid-template-columns:1fr}
+  .route-item{grid-template-columns:1fr}
+  .route-num{width:46px;height:46px;border-radius:12px}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .gallery{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"神秘研究所秘密通道",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "description":"神秘研究所秘密通道主题站，介绍实验区隐藏入口、地下回廊与通风竖井的空间结构。"
+    },
+    {
+      "@type":"Organization",
+      "name":"神秘研究所秘密通道",
+      "url":"https://example.com/",
+      "logo":"https://example.com/logo.png",
+      "areaServed":"中国",
+      "email":"contact@example.com"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"秘密通道的入口究竟在哪里？",
+          "acceptedAnswer":{"@type":"Answer","text":"通道由三处入口组成，分别位于地下车库编号B2-07的检修门后、旧实验楼三层档案室的书架夹层，以及东侧通风竖井的检修口，均需预约后由导览人员带队进入。"}
+        },
+        {
+          "@type":"Question",
+          "name":"如何预约参观神秘研究所秘密通道？",
+          "acceptedAnswer":{"@type":"Answer","text":"通过页面上的预约入口提交参观时间与人数，工作日需提前三天预约，周末与节假日建议提前一周预约。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="神秘研究所秘密通道 首页">
+      <span class="dot" aria-hidden="true">秘</span>
+      <span class="brand-text">神秘研究所秘密通道</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a class="active" href="#top">首页</a></li>
+        <li><a href="#structure">空间结构</a></li>
+        <li><a href="#entrances">入口档案</a></li>
+        <li><a href="#route">路线图解</a></li>
+        <li><a href="#gallery">现场影像</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#visit">预约参观</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Underground Passage Archive</span>
+        <h1 id="heroTitle">走进<em>神秘研究所秘密通道</em>：一份完整的地下空间档案</h1>
+        <p class="lead">
+          在这座占地约七千平方米的封闭研究区内，真正被人记住的并不是地面上的实验楼，而是那些藏在墙体夹层与地下的通道网络。我们把神秘研究所秘密通道的入口位置、回廊走向、通风竖井与安全边界整理成一份可读的档案，帮助第一次到访的人知道该往哪里走，也明白该在什么地方停下。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#route">查看路线图解</a>
+          <a class="btn btn-ghost" href="#visit" id="openVisit2">提交参观预约</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>3 处</b><span>已确认入口</span></div>
+          <div class="stat"><b>1.8 km</b><span>回廊总长度</span></div>
+          <div class="stat"><b>9 段</b><span>可通行区段</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=70" alt="神秘研究所秘密通道的地下回廊，灰色混凝土墙面与尽头微弱灯光" width="900" height="600" loading="eager">
+        <figcaption>东南回廊 B 段，拍摄于检修门开启后</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STRUCTURE -->
+  <section id="structure" aria-labelledby="structureTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Structure</span>
+        <h2 id="structureTitle">秘密通道由哪些部分组成</h2>
+        <p>很多人以为神秘研究所秘密通道只是一条暗道，实际上它是一套彼此连通的立体结构：地面以下的回廊负责横向移动，垂直竖井负责上下转移，夹层与检修间则构成了临时的观察点与缓冲区。理解这三者的关系，比记住一条路线更重要。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="badge">横向系统</span>
+          <h3>地下主回廊</h3>
+          <p>回廊以旧配电室为起点向东延伸，宽度约一米六，二层平台只在部分区段保留。墙体上保留了原始编号，编号顺序恰好对应通道的开凿时间，是辨认方向最可靠的依据。</p>
+        </article>
+        <article class="card">
+          <span class="badge">垂直系统</span>
+          <h3>通风竖井与铁梯</h3>
+          <p>竖井共有三处，分别连接地下层、地下一层与技术夹层。井壁上的铁梯只能单人通过，必须在导览人员确认上方无作业后才能攀爬，切勿在无人陪同的情况下尝试。</p>
+        </article>
+        <article class="card">
+          <span class="badge">缓冲区</span>
+          <h3>夹层与检修间</h3>
+          <p>每一段回廊中途都设有一处检修间，门内放置老式配电箱与图纸复制件。这些空间同时也是应急集合点，进入通道后应先确认最近检修间的位置与出口方向。</p>
+        </article>
+        <article class="card">
+          <span class="badge">最深处</span>
+          <h3>档案夹层</h3>
+          <p>位于回廊中段的一处书架后方，面积不足十平方米，存放着通道早期的手绘测绘图。这里的湿度控制做得最好，也是全线唯一可以看到原始图纸的地方。</p>
+        </article>
+        <article class="card">
+          <span class="badge">边界</span>
+          <h3>封堵区与断头段</h3>
+          <p>全线有三处被封堵的旧通道，其中两处位于西侧，一处位于地下二层。封堵墙体上的日期标记清楚可辨，这些断头段不对外开放，仅作为通道研究的环境参考。</p>
+        </article>
+        <article class="card">
+          <span class="badge">出口</span>
+          <h3>地面检修井</h3>
+          <p>通道唯一的常规出口位于东侧绿化带下方，井口直径约九十厘米，设有双层井盖。出井后是一片开阔空地，便于队伍集合与清点人数。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENTRANCES -->
+  <section id="entrances" aria-labelledby="entrancesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Entrances</span>
+        <h2 id="entrancesTitle">入口档案与筛选</h2>
+        <p>通道入口的公开信息常常互相矛盾，这里按已核验的时间顺序列出三处入口，并提供筛选与搜索，方便你按楼层、开放状态快速定位。所有入口均需预约，现场不设临时开放。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="入口筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="garage" aria-pressed="false">地下层</button>
+        <button class="chip" data-filter="archive" aria-pressed="false">档案室</button>
+        <button class="chip" data-filter="shaft" aria-pressed="false">竖井</button>
+        <div class="search-box">
+          <input type="search" id="entrySearch" placeholder="搜索入口名称或关键词" aria-label="搜索入口">
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示 3 处入口</p>
+
+      <div class="grid grid-3" id="entryGrid">
+        <article class="card entry-card" data-cat="garage" data-keywords="车库 B2-07 检修门 地下">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1590674899484-d5640e854abe?auto=format&fit=crop&w=700&q=70" alt="地下车库编号B2-07的检修门，金属门面带有旧编号喷漆" width="700" height="470" loading="lazy">
+          </div>
+          <span class="badge">地下层</span>
+          <h3>车库 B2-07 检修门</h3>
+          <p>最常见的入口，藏在一排普通车位尽头的检修门后。门内侧有一条短坡道通向主回廊起点，全程干燥，适合作为首次进入的路线。</p>
+        </article>
+        <article class="card entry-card" data-cat="archive" data-keywords="旧实验楼 三层 档案室 书架 夹层">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=70" alt="旧实验楼三层档案室的老式书架，书架侧面可见夹层通道入口" width="700" height="470" loading="lazy">
+          </div>
+          <span class="badge">档案室</span>
+          <h3>三层档案室书架夹层</h3>
+          <p>推开第三排书架的侧板即进入夹层，楼梯狭窄且略带坡度。此入口光线较弱，建议结伴而行，并在进入前确认手电电量。</p>
+        </article>
+        <article class="card entry-card" data-cat="shaft" data-keywords="东侧 通风竖井 检修口 铁梯">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=700&q=70" alt="东侧通风竖井的检修口，圆形井盖已被移开，可见内部铁梯" width="700" height="470" loading="lazy">
+          </div>
+          <span class="badge">竖井</span>
+          <h3>东侧通风竖井检修口</h3>
+          <p>从地面直接进入的入口，井口设双层井盖。井内铁梯约四米，通至地下一层平台，是整个通道网络里垂直落差最大的一处。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROUTE -->
+  <section id="route" aria-labelledby="routeTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Route</span>
+        <h2 id="routeTitle">神秘研究所秘密通道的推荐路线</h2>
+        <p>一条完整的穿越路线分为六段，正常步速约需五十分钟，中途在第二检修间会有一次集合与讲解。下列顺序以车库入口为起点、东侧检修井为终点，反方向行走时请把顺序倒过来读。</p>
+      </div>
+      <div class="route">
+        <article class="route-item">
+          <div class="route-num">01</div>
+          <div>
+            <h3>车库检修门至主回廊起点</h3>
+            <p>进入检修门后沿短坡道下行约二十米，到达主回廊起点。此处墙面编号为 K-01，是全线编号的基准点，可据此判断后续每一段的位置。</p>
+            <div class="route-meta"><span>约 6 分钟</span><span>干燥</span><span>照明正常</span></div>
+          </div>
+        </article>
+        <article class="route-item">
+          <div class="route-num">02</div>
+          <div>
+            <h3>第一检修间与配电夹层</h3>
+            <p>回廊向东后遇到第一检修间，门内保留着老式配电箱与线路图。夹层上方是早期的电缆桥架，抬头可以看到仍然完好的走线，是理解通道用途的关键一处。</p>
+            <div class="route-meta"><span>约 8 分钟</span><span>建议停留</span><span>可拍照</span></div>
+          </div>
+        </article>
+        <article class="route-item">
+          <div class="route-num">03</div>
+          <div>
+            <h3>中段档案夹层</h3>
+            <p>继续前行约一百五十米到达档案夹层，这里存放着通道早期的测绘图。图纸上标注的封堵日期与墙体上的标记一致，可以互相印证。</p>
+            <div class="route-meta"><span>约 10 分钟</span><span>限制人数</span><span>禁止触碰图纸</span></div>
+          </div>
+        </article>
+        <article class="route-item">
+          <div class="route-num">04</div>
+          <div>
+            <h3>第二检修间与集合点</h3>
+            <p>此处是全线唯一设有座椅的检修间，也是导览讲解的固定位置。墙上的应急图标注了三个出口方向，请以这张图为准，不要依赖手机地图。</p>
+            <div class="route-meta"><span>约 12 分钟</span><span>讲解点</span><span>应急集合</span></div>
+          </div>
+        </article>
+        <article class="route-item">
+          <div class="route-num">05</div>
+          <div>
+            <h3>东段回廊至竖井平台</h3>
+            <p>东段回廊坡度上升，地面可见旧轨道痕迹。走到尽头即进入竖井底部平台，此处空间较窄，队伍需分批沿铁梯上行。</p>
+            <div class="route-meta"><span>约 8 分钟</span><span>坡度上升</span><span>分批通行</span></div>
+          </div>
+        </article>
+        <article class="route-item">
+          <div class="route-num">06</div>
+          <div>
+            <h3>检修井出地面</h3>
+            <p>沿铁梯上行约四米后到达井口，由外侧人员协助开启井盖。出井后进入东侧空地，队伍在此清点人数并完成登记，整条路线正式结束。</p>
+            <div class="route-meta"><span>约 6 分钟</span><span>出口</span><span>登记清点</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="action-row">
+        <button class="toggle-btn" id="likeRoute" aria-pressed="false">👍 路线有用 <span id="likeCount">128</span></button>
+        <button class="toggle-btn" id="favRoute" aria-pressed="false">☆ 收藏此路线</button>
+        <button class="toggle-btn" id="copyLink">🔗 复制页面链接</button>
+        <button class="toggle-btn" id="shareRoute">📤 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Gallery</span>
+        <h2 id="galleryTitle">通道现场影像</h2>
+        <p>以下影像记录了神秘研究所秘密通道中不同区段的真实样貌。由于通道内部禁止使用闪光灯，多数照片采用长时间曝光，画面中的光斑来自固定检修灯。</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519669556878-63bdad8a1a49?auto=format&fit=crop&w=600&q=70" alt="主回廊尽头的检修灯，暖色光斑照亮混凝土墙面" width="600" height="450" loading="lazy">
+          <figcaption>主回廊尽头的检修灯</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1509023464722-18d996393ca8?auto=format&fit=crop&w=600&q=70" alt="通风竖井内部的铁梯，垂直向上通往地面检修口" width="600" height="450" loading="lazy">
+          <figcaption>竖井内部铁梯</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1454789548928-9efd52dc4031?auto=format&fit=crop&w=600&q=70" alt="档案夹层中的手绘通道测绘图，纸张泛黄并被固定在展示板上" width="600" height="450" loading="lazy">
+          <figcaption>档案夹层的原始测绘图</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="东侧检修井出口外的空地，夜间可见井口周围的管线标识" width="600" height="450" loading="lazy">
+          <figcaption>东侧检修井出口</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2 id="faqTitle">关于秘密通道的常见问题</h2>
+        <p>以下问题来自观众与预约者最常提出的疑问，内容均以现场核验为准。点击问题即可展开答案。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>秘密通道的入口究竟在哪里？</summary>
+          <div class="faq-body">通道由三处入口组成，分别位于地下车库编号 B2-07 的检修门后、旧实验楼三层档案室的书架夹层，以及东侧通风竖井的检修口。三处入口均需预约后由导览人员带队进入，现场不会临时开放，也不会在入口处张贴明显标识。</div>
+        </details>
+        <details>
+          <summary>如何预约参观神秘研究所秘密通道？</summary>
+          <div class="faq-body">通过页面上的预约入口提交参观时间与人数即可。工作日需提前三天预约，周末与节假日建议提前一周预约。单场人数上限为十二人，超过人数会自动顺延到下一场次。</div>
+        </details>
+        <details>
+          <summary>通道内允许拍照吗？</summary>
+          <div class="faq-body">允许，但禁止使用闪光灯。部分区段设有固定拍摄点，导览人员会主动提示。档案夹层内的图纸禁止触碰，也不允许近距离翻拍，以免造成损伤。</div>
+        </details>
+        <details>
+          <summary>需要自备照明设备吗？</summary>
+          <div class="faq-body">不必自备，通道内的检修照明保持常亮。不过由于部分转角光线较弱，建议携带一支小型手电作为补充。导览人员会提供备用应急灯，离开时统一收回。</div>
+        </details>
+        <details>
+          <summary>通道封堵段为什么不对公众开放？</summary>
+          <div class="faq-body">全线有三处被封堵的旧通道，封堵墙体上的日期标记清楚记录了关闭时间。这些区段不具备安全通行条件，仅作为通道研究的环境参考，因此不开放。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMENTS + VISIT -->
+  <section id="visit" aria-labelledby="visitTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Visit</span>
+        <h2 id="visitTitle">预约参观与现场须知</h2>
+        <p>参观通道不收取费用，但需提前预约并遵守现场管理要求。请在下方提交信息，我们会在一个工作日内回复确认。同时这里也保留了观众的体验留言，欢迎阅读或展开更多。</p>
+      </div>
+
+      <div class="strip">
+        <div>
+          <h3>现场须知</h3>
+          <p>穿着平底鞋，避免裙装与长飘带衣物；通道内禁止奔跑与逆行；如遇身体不适，请立即告知最近的导览人员，并前往最近的检修间等待；出井后请在空地完成人数清点再离开。</p>
+        </div>
+        <div>
+          <h3>开放时段</h3>
+          <p>周二至周日，上午九时三十分至十一时三十分，下午一时三十分至四时三十分，各设四场，每场十二人。周一为通道检修日，不安排参观。遇雨天仅开放地下层与档案室入口。</p>
+        </div>
+      </div>
+
+      <div class="action-row">
+        <button class="btn btn-primary" id="openVisit">立即预约参观</button>
+        <button class="toggle-btn" id="toggleComments" aria-expanded="false">💬 展开观众留言</button>
+      </div>
+
+      <div class="comment-list" id="commentList" hidden>
+        <article class="comment">
+          <strong>林一舟</strong><time datetime="2026-11-28">2026-11-28</time>
+          <p>从 B2-07 进去后，回廊编号的规律比想象中好认。走到档案夹层那一段光线确实很弱，建议带小手电。</p>
+        </article>
+        <article class="comment">
+          <strong>许慕青</strong><time datetime="2026-11-22">2026-11-22</time>
+          <p>竖井的铁梯比照片里更陡，分批通行很必要。导览在第二检修间讲的那段关于封堵日期的事，让我印象很深。</p>
+        </article>
+        <article class="comment">
+          <strong>周砚白</strong><time datetime="2026-11-15">2026-11-15</time>
+          <p>整体五十分钟左右，节奏刚好。出井后清点人数这一点做得很认真，体验比较完整。</p>
+        </article>
+        <div class="comment-more">
+          <button class="toggle-btn" id="loadMore">加载更多留言</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>神秘研究所秘密通道</h4>
+        <p style="color:var(--muted);font-size:.88rem;margin:.2rem 0 0">
+          一份关于地下回廊、隐藏入口与通风竖井的空间档案。所有内容以现场核验为准，参观请提前预约。
+        </p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#structure">空间结构</a></li>
+          <li><a href="#entrances">入口档案</a></li>
+          <li><a href="#route">路线图解</a></li>
+          <li><a href="#gallery">现场影像</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参观信息</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#visit">预约须知</a></li>
+          <li><a href="#visit">现场管理要求</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>邮箱：contact@example.com</li>
+          <li>开放日：周二至周日</li>
+          <li>单场人数：12 人</li>
+          <li>通道总长：1.8 公里</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 神秘研究所秘密通道 · 内容以现场核验为准</span>
+      <span>本页包含秘密通道入口、路线图解与预约信息</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">关闭</button>
+    <h3 id="modalTitle">预约参观神秘研究所秘密通道</h3>
+    <p>填写以下信息后提交，我们会在一个工作日内回复确认。单场人数上限 12 人。</p>
+    <label for="visitName" style="font-size:.85rem;color:var(--muted)">姓名</label>
+    <input id="visitName" type="text" placeholder="请输入姓名" autocomplete="name">
+    <label for="visitDate" style="font-size:.85rem;color:var(--muted)">期望日期</label>
+    <input id="visitDate" type="date">
+    <button class="btn btn-primary" id="submitVisit" style="width:100%;justify-content:center">提交预约</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 入口筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var entryCards = document.querySelectorAll('.entry-card');
+  var searchInput = document.getElementById('entrySearch');
+  var resultNote = document.getElementById('resultNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    entryCards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKw = kw === '' || text.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    if(shown === 0){
+      resultNote.textContent = '没有匹配的入口，尝试更换关键词或切换筛选。';
+    }else{
+      resultNote.textContent = '当前显示 ' + shown + ' 处入口';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeRoute');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var liked = likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.innerHTML = (liked ? '👍 已点赞 ' : '👍 路线有用 ') + '<span id="likeCount">' + likeCount.textContent + '</span>';
+    showToast(liked ? '已记录你的点赞' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favRoute');
+  favBtn.addEventListener('click', function(){
+    var faved = favBtn.classList.toggle('faved');
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏此路线' : '☆ 收藏此路线';
+    showToast(faved ? '路线已加入收藏' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareRoute');
+  shareBtn.addEventListener('click', function(){
+    showToast('分享方式：复制本页链接，发送给同行参观的伙伴');
+  });
+
+  /* 评论展开 */
+  var toggleComments = document.getElementById('toggleComments');
+  var commentList = document.getElementById('commentList');
+  toggleComments.addEventListener('click', function(){
+    var hidden = commentList.hasAttribute('hidden');
+    if(hidden){
+      commentList.removeAttribute('hidden');
+      toggleComments.setAttribute('aria-expanded','true');
+      toggleComments.textContent = '💬 收起观众留言';
+    }else{
+      commentList.setAttribute('hidden','');
+      toggleComments.setAttribute('aria-expanded','false');
+      toggleComments.textContent = '💬 展开观众留言';
+    }
+  });
+
+  /* 加载更多留言 */
+  var loadMore = document.getElementById('loadMore');
+  loadMore.addEventListener('click', function(){
+    var list = document.getElementById('commentList');
+    var more = document.createElement('article');
+    more.className = 'comment';
+    more.innerHTML = '<strong>苏明远</strong><time datetime="2026-12-01">2026-12-01</time>' +
+      '<p>第二次来，走了从东侧竖井下行的反向路线，才发现回廊编号在倒着读时同样成立，比想象中有意思。</p>';
+    list.insertBefore(more, loadMore.parentNode);
+    loadMore.parentNode.style.display = 'none';
+    showToast('已加载更多留言');
+  });
+
+  /* 预约弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var openVisit = document.getElementById('openVisit');
+  var openVisit2 = document.getElementById('openVisit2');
+  var modalClose = document.getElementById('modalClose');
+  var submitVisit = document.getElementById('submitVisit');
+
+  function openModal(){
+    modalMask.classList.add('open');
+  }
+  function closeModal(){
+    modalMask.classList.remove('open');
+  }
+  openVisit.addEventListener('click', openModal);
+  if(openVisit2){ openVisit2.addEventListener('click', function(e){ e.preventDefault(); openModal(); }); }
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+  submitVisit.addEventListener('click', function(){
+    var name = document.getElementById('visitName').value.trim();
+    var date = document.getElementById('visitDate').value;
+    if(!name){
+      showToast('请先填写姓名');
+      return;
+    }
+    if(!date){
+      showToast('请选择期望日期');
+      return;
+    }
+    closeModal();
+    showToast('预约信息已提交，我们将尽快回复确认');
+    document.getElementById('visitName').value = '';
+    document.getElementById('visitDate').value = '';
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      backTop.classList.add('show');
+    }else{
+      backTop.classList.remove('show');
+    }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = document.querySelectorAll('.nav a');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id], main#top'));
+  var observer = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        var id = entry.target.getAttribute('id');
+        navLinks.forEach(function(a){
+          a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+        });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){ observer.observe(s); });
+
+})();
+</script>
+</body>
+</html>
